@@ -1,0 +1,223 @@
+!DOCTYPE html>
+<h<tml lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agro Forte, Futuro Sustentável</title>
+    <style>
+        /* Paleta de Cores Barbie */
+        :root {
+            --barbie-pink-dark: #E6007E;
+            --barbie-pink-bright: #FF69B4;
+            --barbie-pink-light: #FFC0CB;
+            --barbie-soft-bg: #FFF0F5;
+            --text-dark: #333333;
+            --white: #FFFFFF;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--barbie-soft-bg);
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+
+        /* Cabeçalho */
+        header {
+            background: linear-gradient(135deg, var(--barbie-pink-dark), var(--barbie-pink-bright));
+            color: var(--white);
+            text-align: center;
+            padding: 3rem 1rem;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+        }
+
+        header p {
+            font-size: 1.2rem;
+            font-weight: 300;
+        }
+
+        /* Conteúdo Principal */
+        main {
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+
+        /* Seção de Introdução */
+        .intro {
+            background-color: var(--white);
+            padding: 2rem;
+            border-radius: 15px;
+            border-left: 5px solid var(--barbie-pink-dark);
+            margin-bottom: 2rem;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+
+        /* Grid de Pilares */
+        .grid-pilares {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+
+        .card {
+            background-color: var(--white);
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        /* Espaço para Imagens (Placholders Coloridos e Ilustrativos) */
+        .card-img {
+            height: 200px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            font-weight: bold;
+            font-size: 1.2rem;
+            text-align: center;
+            padding: 1rem;
+            background-size: cover;
+            background-position: center;
+        }
+
+        .img-agro {
+            background: linear-gradient(rgba(230, 0, 126, 0.7), rgba(255, 105, 180, 0.7)), url('https://images.unsplash.com/photo-1530595467537-0b5996c41f2d?auto=format&fit=crop&q=80&w=600') center/cover;
+        }
+
+        .img-familiar {
+            background: linear-gradient(rgba(255, 105, 180, 0.7), rgba(255, 192, 203, 0.7)), url('https://images.unsplash.com/photo-1593113598332-cd288d649433?auto=format&fit=crop&q=80&w=600') center/cover;
+        }
+
+        .img-sustentavel {
+            background: linear-gradient(rgba(230, 0, 126, 0.6), rgba(50, 50, 50, 0.6)), url('https://images.unsplash.com/photo-1464241353294-547fe86850d5?auto=format&fit=crop&q=80&w=600') center/cover;
+        }
+
+        .card-content {
+            padding: 1.5rem;
+        }
+
+        .card-content h2 {
+            color: var(--barbie-pink-dark);
+            margin-bottom: 1rem;
+            font-size: 1.4rem;
+        }
+
+        /* Botão Interativo */
+        .btn-interativo {
+            background-color: var(--barbie-pink-dark);
+            color: var(--white);
+            border: none;
+            padding: 0.6rem 1.2rem;
+            border-radius: 20px;
+            cursor: pointer;
+            font-weight: bold;
+            margin-top: 1rem;
+            transition: background-color 0.2s;
+        }
+
+        .btn-interativo:hover {
+            background-color: var(--barbie-pink-bright);
+        }
+
+        /* Rodapé */
+        footer {
+            background-color: var(--barbie-pink-dark);
+            color: var(--white);
+            text-align: center;
+            padding: 1.5rem;
+            margin-top: 3rem;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Agro Forte, Futuro Sustentável</h1>
+        <p>O equilíbrio essencial entre a alta produção e a preservação do meio ambiente</p>
+    </header>
+
+    <main>
+        <section class="intro">
+            <h2>O Desafio do Século XXI</h2>
+            <p>Alimentar uma população global em constante crescimento exige o poder do agronegócio em larga escala e a resiliência da agricultura familiar. O grande objetivo do setor é alinhar essa capacidade produtiva com práticas tecnológicas e ecológicas que protejam nossos recursos naturais.</p>
+        </section>
+
+        <section class="grid-pilares">
+            <article class="card">
+                <div class="card-img img-agro" id="imgAgro">Grande Escala & Tecnologia</div>
+                <div class="card-content">
+                    <h2>O Poder do Agronegócio</h2>
+                    <p>Responsável por impulsionar a economia e garantir a segurança alimentar global através de alta tecnologia, biotecnologia e logística eficiente. O desafio atual é a descarbonização e o uso inteligente da água.</p>
+                    <button class="btn-interativo" onclick="mostrarMensagem('agro')">Ver Impacto</button>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="card-img img-familiar" id="imgFamiliar">Diversidade & Subsistência</div>
+                <div class="card-content">
+                    <h2>A Força da Agricultura Familiar</h2>
+                    <p>Essencial para levar alimentos frescos à mesa da população local. Representa a preservação de tradições e a diversificação de culturas, funcionando como a base econômica de milhares de municípios.</p>
+                    <button class="btn-interativo" onclick="mostrarMensagem('familiar')">Ver Impacto</button>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="card-img img-sustentavel" id="imgSustentavel">Equilíbrio com a Natureza</div>
+                <div class="card-content">
+                    <h2>Sustentabilidade no Campo</h2>
+                    <p>O elo que une a produção à conservação. Práticas como o plantio direto, rotação de culturas, sistemas ILPF (Integração Lavoura-Pecuária-Floresta) e bioinsumos garantem a proteção do solo e da biodiversidade.</p>
+                    <button class="btn-interativo" onclick="mostrarMensagem('sustentavel')">Ver Impacto</button>
+                </div>
+            </article>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 - Agro em Tons de Rosa. Desenvolvido com foco no futuro do planeta.</p>
+    </footer>
+
+    <script>
+        // Função Javascript para adicionar interatividade aos botões
+        function mostrarMensagem(tipo) {
+            let mensagem = "";
+            
+            switch(tipo) {
+                case 'agro':
+                    mensagem = "🚀 O Agronegócio moderno utiliza drones e IA para reduzir o desperdício de defensivos agrícolas em até 80%!";
+                    break;
+                case 'familiar':
+                    mensagem = "🌱 A agricultura familiar produz cerca de 70% dos alimentos consumidos diariamente no Brasil!";
+                    break;
+                case 'sustentavel':
+                    mensagem = "🌍 O equilíbrio está na preservação: o Brasil é pioneiro em tecnologias que fixam carbono diretamente no solo de cultivo.";
+                    break;
+                default:
+                    mensagem = "Juntos por um futuro melhor!";
+            }
+            
+            alert(mensagem);
+        }
+    </script>
+</body>
+</html>
